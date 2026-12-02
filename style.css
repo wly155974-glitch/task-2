@@ -1,0 +1,178 @@
+/* تنسيق الصفحة بالكامل */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+    background-color: #f8eef7;
+    color: #4f354c;
+}
+
+
+/* الحاوية الرئيسية */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background-color: #fffafd;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(120, 70, 110, 0.20);
+}
+
+
+/* عنوان الصفحة */
+
+h1 {
+    text-align: center;
+    color: #7b3f75;
+    margin-bottom: 10px;
+}
+
+
+/* اسم الطالبة */
+
+.student-name {
+    text-align: center;
+    color: #9a5c91;
+    font-size: 17px;
+}
+
+
+/* عنوان الأقسام */
+
+h2 {
+    color: #7b3f75;
+    margin-top: 30px;
+}
+
+
+/* صندوق الـ Form */
+
+.form-box {
+    background-color: #f3e1f1;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+
+/* Labels */
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #5e3b59;
+}
+
+
+/* حقول الإدخال */
+
+input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d7b6d2;
+    border-radius: 7px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+
+/* عند الضغط على الحقل */
+
+input:focus {
+    outline: none;
+    border-color: #b76caf;
+}
+
+
+/* الأزرار */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+
+    border: none;
+    border-radius: 7px;
+
+    background-color: #b76caf;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* تأثير عند مرور الماوس */
+
+button:hover {
+    background-color: #8f4f87;
+}
+
+
+/* الجداول */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+
+/* خلايا الجدول */
+
+th,
+td {
+    border: 1px solid #d9bfd6;
+    padding: 12px;
+    text-align: center;
+}
+
+
+/* رأس الجدول */
+
+th {
+    background-color: #b76caf;
+    color: white;
+}
+
+
+/* الصفوف */
+
+td {
+    color: #4f354c;
+}
+
+
+/* الطلاب المتعثرين */
+
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f6eaf5;
+    border-radius: 10px;
+}
+
+
+/* تنسيق المتوسط الجديد */
+
+.new-average {
+    font-weight: bold;
+    color: #8f4f87;
+}
+
+
+/* رسالة عدم وجود طلاب */
+
+.no-students {
+    text-align: center;
+    color: #9a5c91;
+    font-weight: bold;
+}
+
